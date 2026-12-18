@@ -17,7 +17,7 @@
     "mastra",
     "workflow"
   ],
-  "author": "RunPod",
+  "author": "Runpod",
   "license": "MIT",
   "type": "module",
   "dependencies": {
